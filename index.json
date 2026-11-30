@@ -24,11 +24,11 @@
       "webtoon/webcomic",
       "mainstream"
     ],
-    "status": "ok",
-    "checkedAt": "2026-11-29T17:24:47.355Z",
-    "probeReason": "search_and_detail_verified",
+    "status": "unverified",
+    "checkedAt": "2026-11-30T21:55:39.839Z",
+    "probeReason": "download_HTTP_404",
     "failureStreak": 0,
-    "probeHash": "ade46d9b3f333a9bf1f7fc639d3d85d631200f393507d3abf2acbab74c985756"
+    "probeHash": "0.0.45|https://raw.githubusercontent.com/m2k3a/mangayomi-extensions/main/javascript/manga/src/all/webtoons.js"
   },
   {
     "name": "ReadComicOnline",
@@ -56,7 +56,7 @@
       "mainstream"
     ],
     "status": "unverified",
-    "checkedAt": "2026-11-29T17:24:47.355Z",
+    "checkedAt": "2026-11-30T21:55:39.839Z",
     "probeReason": "runtime_The_operation_was_aborted_due_to_timeout",
     "failureStreak": 0,
     "probeHash": "5696634ffaa2036caceb7138825561e0c5206a463143eda50cedb8eb5e4d214f"
@@ -83,10 +83,10 @@
     "sourceCodeLanguage": 1,
     "notes": "",
     "status": "unverified",
-    "checkedAt": "2026-11-29T17:24:47.355Z",
-    "probeReason": "detail_not_verified",
+    "checkedAt": "2026-11-30T21:55:39.839Z",
+    "probeReason": "download_HTTP_404",
     "failureStreak": 0,
-    "probeHash": "dc60ba0e5a8b4858e36e7da2a7946d2665b6940b0888e384a1e78548bffbf96f"
+    "probeHash": "0.2.14|https://raw.githubusercontent.com/m2k3a/mangayomi-extensions/main/javascript/manga/src/en/asurascans.js"
   },
   {
     "name": "Weeb Central",
@@ -110,9 +110,9 @@
     "sourceCodeLanguage": 1,
     "notes": "Live-tested Manga Reader candidate; no unsupported host APIs.",
     "status": "unverified",
-    "checkedAt": "2026-11-29T17:24:47.355Z",
-    "probeReason": "runtime_Cannot_read_properties_of_undefined_reading_values_",
+    "checkedAt": "2026-11-30T21:55:39.839Z",
+    "probeReason": "download_HTTP_404",
     "failureStreak": 0,
-    "probeHash": "77fd999daeb9312022fd0bc559180a4d9845cec58b4edf0f220a27ac106147b2"
+    "probeHash": "0.1.0|https://raw.githubusercontent.com/m2k3a/mangayomi-extensions/main/javascript/manga/src/en/weebcentral.js"
   }
 ]
