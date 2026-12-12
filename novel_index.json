@@ -21,7 +21,7 @@
     "sourceCodeLanguage": 1,
     "notes": "EPUBs are automatically downloaded to view chapters! Downloads from Libgen might be slow!",
     "status": "unverified",
-    "checkedAt": "2026-12-11T02:18:01.068Z",
+    "checkedAt": "2026-12-12T02:06:54.665Z",
     "probeReason": "download_HTTP_404",
     "failureStreak": 0,
     "probeHash": "0.0.2|https://raw.githubusercontent.com/m2k3a/mangayomi-extensions/main/javascript/novel/src/all/annasarchive.js"
@@ -48,7 +48,7 @@
     "sourceCodeLanguage": 1,
     "notes": "This extension requires you to login to view the chapters!",
     "status": "unverified",
-    "checkedAt": "2026-12-11T02:18:01.068Z",
+    "checkedAt": "2026-12-12T02:06:54.665Z",
     "probeReason": "download_HTTP_404",
     "failureStreak": 0,
     "probeHash": "0.0.5|https://raw.githubusercontent.com/m2k3a/mangayomi-extensions/main/javascript/novel/src/en/novelupdates.js"
@@ -75,7 +75,7 @@
     "sourceCodeLanguage": 1,
     "notes": "Fixed ongoing/completed status mapping for Manga Reader.",
     "status": "unverified",
-    "checkedAt": "2026-12-11T02:18:01.068Z",
+    "checkedAt": "2026-12-12T02:06:54.665Z",
     "probeReason": "runtime_HTTP_403",
     "failureStreak": 0,
     "probeHash": "704ec4cbb2cf65335cc9704b22ea6798637ae50251b1427a6911b4910418163d"
@@ -102,7 +102,7 @@
     "sourceCodeLanguage": 1,
     "notes": "Updated listing route for current Wordrain69 site.",
     "status": "unverified",
-    "checkedAt": "2026-12-11T02:18:01.068Z",
+    "checkedAt": "2026-12-12T02:06:54.665Z",
     "probeReason": "runtime_HTTP_403",
     "failureStreak": 0,
     "probeHash": "9a406c315aa6e1c180800bb2306ab28ef7f91d3d2f317cc3f48a7c8ae676f962"
@@ -128,9 +128,9 @@
     "additionalParams": "",
     "sourceCodeLanguage": 1,
     "notes": "Return chapter HTML as a string for Manga Reader compatibility.",
-    "status": "ok",
-    "checkedAt": "2026-12-11T02:18:01.068Z",
-    "probeReason": "search_and_detail_verified",
+    "status": "unverified",
+    "checkedAt": "2026-12-12T02:06:54.665Z",
+    "probeReason": "runtime_HTTP_520",
     "failureStreak": 0,
     "probeHash": "1b88af4970d993acd13de45709287815cd17c6c3263c50b54b960289ba61c86f"
   },
@@ -156,7 +156,7 @@
     "sourceCodeLanguage": 1,
     "notes": "",
     "status": "unverified",
-    "checkedAt": "2026-12-11T02:18:01.068Z",
+    "checkedAt": "2026-12-12T02:06:54.665Z",
     "probeReason": "download_HTTP_404",
     "failureStreak": 0,
     "probeHash": "0.0.1|https://raw.githubusercontent.com/m2k3a/mangayomi-extensions/main/javascript/novel/src/ar/kolnovel.js"
